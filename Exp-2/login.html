@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center;
+           background: linear-gradient(135deg, #a445f5, #3fb6e8); }
+    form { width: 350px; padding: 35px; background: #fff; border-radius: 10px; text-align: center; }
+    .field { display: flex; align-items: center; border-bottom: 2px solid #ddd; margin: 8px 0 22px; }
+    .field img { width: 18px; margin-right: 8px; }
+    .field input { border: none; outline: none; width: 100%; padding: 6px; }
+    label { display: block; text-align: left; font-size: 13px; }
+    button { width: 100%; padding: 12px; border: none; border-radius: 25px; color: #fff;
+             background: linear-gradient(90deg, #a445f5, #2fd3e0); cursor: pointer; }
+    .social { display: flex; justify-content: center; align-items: center; gap: 12px; }
+    .social img { width: 35px; height: 35px; object-fit: contain; margin: 0; display: block; }
+    p { font-size: 13px; color: #666; }
+  </style>
+</head>
+<body>
+  <form>
+    <h1>Login</h1>
+
+    <label>Username</label>
+    <div class="field">
+      <img src="images/user.png" alt="user">
+      <input type="text" placeholder="Type your username">
+    </div>
+
+    <label>Password</label>
+    <div class="field">
+      <img src="images/lock.png" alt="lock">
+      <input type="password" placeholder="Type your password">
+    </div>
+
+    <button>LOGIN</button>
+
+    <p>Or Sign Up Using</p>
+    <div class="social">
+      <img src="images/facebook.png" alt="facebook">
+      <img src="images/twitter.png" alt="twitter">
+      <img src="images/google.png" alt="google">
+    </div>
+
+    <p>Or Sign Up Using</p>
+    <a href="#">SIGN UP</a>
+  </form>
+</body>
+</html>
